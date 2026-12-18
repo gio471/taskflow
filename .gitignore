@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+out/
+**/out/
+.next/
+**/.next/
+.turbo/
+**/.turbo/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing / coverage
+coverage/
+**/coverage/
+.vitest/
+**/.vitest/
+
+# TypeScript
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Local agent/editor state
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OpenCode / local tool state
+.opencode/
+**/.opencode/
+
+# Keep committed on purpose
+# - skills-lock.json pins installed skill versions
+# - .agents/skills/ contains editable project skills
+# - .env.example documents required env vars
